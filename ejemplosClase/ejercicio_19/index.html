@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 19: Iniciación a Objetos en JavaScript (Nivel Básico) · Ramón Abramo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor-principal">
+    <!-- Hero Header -->
+    <header class="hero">
+      <div class="badge-curso">CONFECCIÓN Y PUBLICACIÓN DE PÁGINAS WEB · MÓDULO JS BÁSICO</div>
+      <h1>📦 Ejercicio 19: Iniciación a Objetos Literales en JavaScript</h1>
+      <p class="lead">
+        Aprende paso a paso los fundamentos de los objetos en JavaScript sin complicaciones: de variables sueltas a estructuras organizadas con <code>{ clave: valor }</code>, lectura por punto y corchetes, métodos sencillos con <code>this</code>, listas de objetos y conexión directa con el DOM.
+      </p>
+      <div class="autor-badge">Profesor: Ramón Abramo · Santander (Cantabria) · Curso 2026</div>
+    </header>
+
+    <!-- Grid de Pilares Didácticos -->
+    <section class="grid-teoria">
+      <div class="tarjeta-teoria">
+        <div class="tag tag-sintaxis">FUNDAMENTOS</div>
+        <h3>🏷️ Objeto Literal { }</h3>
+        <p>Agrupa pares <code>clave: valor</code> para reunir toda la información de una entidad (un alumno, un producto, un usuario) en una sola variable.</p>
+        <div class="analogia">📁 <strong>Analogía:</strong> Una ficha de cartulina con campos etiquetados.</div>
+      </div>
+
+      <div class="tarjeta-teoria">
+        <div class="tag tag-metodo">ACCESO Y CONTROL</div>
+        <h3>🔍 Punto y Corchetes</h3>
+        <p>Accede con <code>objeto.propiedad</code> de forma limpia o con <code>objeto['propiedad']</code> cuando la clave viene de una variable.</p>
+        <div class="analogia">🗝️ <strong>Analogía:</strong> La llave exacta para abrir cada cajón del mueble.</div>
+      </div>
+
+      <div class="tarjeta-teoria">
+        <div class="tag tag-coleccion">ACCIONES</div>
+        <h3>⚙️ Métodos y 'this'</h3>
+        <p>Añade funciones dentro del objeto que interactúan con sus propios datos utilizando la palabra clave <code>this</code> ("este mismo objeto").</p>
+        <div class="analogia">🕹️ <strong>Analogía:</strong> El acelerador de un coche que incrementa su propia velocidad.</div>
+      </div>
+
+      <div class="tarjeta-teoria">
+        <div class="tag tag-json">COLECCIONES</div>
+        <h3>📋 Arrays de Objetos</h3>
+        <p>Combina listas y objetos para representar catálogos reales en la web y recórrelos de forma intuitiva con bucles <code>for...of</code>.</p>
+        <div class="analogia">📚 <strong>Analogía:</strong> Una estantería donde cada libro es un objeto con título y precio.</div>
+      </div>
+    </section>
+
+    <!-- Documentación Oficial y PDFs -->
+    <section class="seccion-bloque">
+      <h2>📚 Documentación Oficial y Cuadernos PDF (Nivel Básico)</h2>
+      <p class="seccion-sub">Manuales interactivos de alta calidad con portada dedicada, índice interactivo con hipervínculos internos y marcadores PDF nativos.</p>
+      <div class="grid-enlaces">
+        <a href="Manual de Referencia Rápida - Objetos Literales en JavaScript.pdf" target="_blank" class="tarjeta-enlace doc-pdf">
+          <span class="icono-enlace">📄</span>
+          <div>
+            <strong>Manual de Referencia Rápida (PDF · 7 Págs)</strong>
+            <p>Guía didáctica elemental: anatomía {}, lectura punto/corchetes, mutabilidad, métodos con this, arrays de objetos y DOM.</p>
+          </div>
+        </a>
+
+        <a href="Prácticas Guiadas - Objetos Literales en JavaScript.pdf" target="_blank" class="tarjeta-enlace doc-pdf">
+          <span class="icono-enlace">🛠️</span>
+          <div>
+            <strong>Prácticas Guiadas de Aula (PDF · 6 Págs)</strong>
+            <p>Cuaderno paso a paso para el alumno: Práctica 1 (Ficha del Alumno) y Práctica 2 (Mini-Catálogo), guiones y soluciones.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Infografías de Estudio -->
+    <section class="seccion-bloque">
+      <h2>🖼️ Infografías Visuales de Estudio</h2>
+      <div class="grid-infografias">
+        <div class="tarjeta-info">
+          <h3>Infografía 1: Objetos en Notación Literal</h3>
+          <p>Estructura, propiedades y acceso a miembros.</p>
+          <img src="infografias/objetosLiteral.jpg" alt="Infografía Objetos Literales" class="img-preview" onclick="window.open(this.src)">
+        </div>
+
+        <div class="tarjeta-info">
+          <h3>Infografía 2: Objetos y Formato JSON</h3>
+          <p>Diferencias clave entre objeto JavaScript y cadena JSON.</p>
+          <img src="infografias/objetosJSON.jpg" alt="Infografía JSON" class="img-preview" onclick="window.open(this.src)">
+        </div>
+      </div>
+    </section>
+
+    <!-- Ejemplos del Manual Interactivos -->
+    <section class="seccion-bloque">
+      <h2>🚀 Demostraciones Prácticas del Manual (6 Aplicaciones)</h2>
+      <p class="seccion-sub">Entornos de prueba interactivos diseñados para el aula con código claro y comentado paso a paso.</p>
+      
+      <div class="grid-demos">
+        <div class="tarjeta-demo">
+          <div class="demo-num">01</div>
+          <h3>🏷️ Objeto Producto Básico</h3>
+          <p>Sintaxis literal, lectura por punto y corchetes, adición dinámica y borrado con <code>delete</code>.</p>
+          <a href="ejemplos_manual/01_producto_basico/index.html" class="btn-demo">Abrir Demostración ↗</a>
+        </div>
+
+        <div class="tarjeta-demo">
+          <div class="demo-num">02</div>
+          <h3>💳 Cuenta Bancaria y 'this'</h3>
+          <p>Métodos que modifican <code>this.saldo</code>, validación de saldo disponible y registro de movimientos.</p>
+          <a href="ejemplos_manual/02_cuenta_bancaria/index.html" class="btn-demo">Abrir Demostración ↗</a>
+        </div>
+
+        <div class="tarjeta-demo">
+          <div class="demo-num">03</div>
+          <h3>🎓 Expediente del Estudiante</h3>
+          <p>Objetos anidados (dirección), arrays internos (notas) y cálculo de media mediante <code>this</code>.</p>
+          <a href="ejemplos_manual/03_estudiante_anidado/index.html" class="btn-demo">Abrir Demostración ↗</a>
+        </div>
+
+        <div class="tarjeta-demo">
+          <div class="demo-num">04</div>
+          <h3>🛍️ Catálogo: Arrays de Objetos</h3>
+          <p>Colección de productos, filtrado reactivo por disponibilidad y ordenación por precio con <code>for...of</code>.</p>
+          <a href="ejemplos_manual/04_catalogo_arrays/index.html" class="btn-demo">Abrir Demostración ↗</a>
+        </div>
+
+        <div class="tarjeta-demo">
+          <div class="demo-num">05</div>
+          <h3>🔤 Inspección y Serialización JSON</h3>
+          <p>Uso de <code>Object.keys()</code>, <code>Object.values()</code>, <code>JSON.stringify</code> y guardado en <code>localStorage</code>.</p>
+          <a href="ejemplos_manual/05_claves_y_json/index.html" class="btn-demo">Abrir Demostración ↗</a>
+        </div>
+
+        <div class="tarjeta-demo">
+          <div class="demo-num">06</div>
+          <h3>🐾 Mascota Virtual y el DOM</h3>
+          <p>Modificación de propiedades en tiempo real, métodos reactivos con <code>this</code> y actualización de barras en la web.</p>
+          <a href="ejemplos_manual/06_objeto_interactivo_dom/index.html" class="btn-demo">Abrir Demostración ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prácticas Guiadas del Alumno -->
+    <section class="seccion-bloque">
+      <h2>🛠️ Prácticas Guiadas de Aula y Soluciones Oficiales</h2>
+      <p class="seccion-sub">Cada práctica incluye la plantilla con comentarios y TODOs para el estudiante, y la solución resuelta por el profesor.</p>
+
+      <div class="grid-practicas">
+        <!-- Práctica 1 -->
+        <div class="tarjeta-practica">
+          <span class="badge-practica">PRÁCTICA 1</span>
+          <h3>🎓 Ficha Interactiva del Alumno</h3>
+          <p>Modela el objeto <code>alumno</code> con sus calificaciones, método <code>calcularMedia()</code> con <code>this</code>, método de estado y botón para subir notas en el DOM.</p>
+          <div class="enlaces-practica">
+            <a href="practicas/practica_01_alumno/index.html" class="btn-practica btn-alumno">💻 Plantilla Alumno</a>
+            <a href="practicas/soluciones/practica_01_alumno/index.html" class="btn-practica btn-solucion">💡 Solución Oficial</a>
+          </div>
+        </div>
+
+        <!-- Práctica 2 -->
+        <div class="tarjeta-practica">
+          <span class="badge-practica">PRÁCTICA 2</span>
+          <h3>🛒 Mini-Catálogo de Productos</h3>
+          <p>Gestiona una colección con un array de objetos literales, renderizado dinámico con <code>for...of</code>, botón para vender unidades de stock y formulario de alta rápida.</p>
+          <div class="enlaces-practica">
+            <a href="practicas/practica_02_catalogo/index.html" class="btn-practica btn-alumno">💻 Plantilla Alumno</a>
+            <a href="practicas/soluciones/practica_02_catalogo/index.html" class="btn-practica btn-solucion">💡 Solución Oficial</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="pie-portal">
+      <p><strong>Curso de Confección y Publicación de Páginas Web (IFCD0110)</strong></p>
+      <p>Diseño y desarrollo pedagógico: <strong>Ramón Abramo</strong> · Santander (Cantabria) · 2026</p>
+      <div class="links-pie">
+        <a href="../index.html">⬅️ Volver a la raíz de ejercicios iniciales</a>
+        <a href="manual_referencia_rapida.html" target="_blank">📄 Manual HTML</a>
+        <a href="practicas_guiadas.html" target="_blank">🛠️ Prácticas HTML</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
