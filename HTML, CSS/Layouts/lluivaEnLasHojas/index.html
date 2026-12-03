@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lluvia en las hojas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            color: white;
+            /* border: 1px solid black; */
+        }
+
+        body {
+            background-image: url("images/body.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 75%;
+        }
+
+        #contenedor {
+            width: 90%;
+            margin: 0 auto;
+            background-image: url("images/fondo.jpg");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: .75fr 1fr repeat(3, 5fr);
+            gap: 10px;
+        }
+
+        a {
+            color: limegreen;
+            text-decoration: none;
+        }
+
+        nav {
+            background-color: rgb(1, 44, 1);
+            grid-column: 1/3;
+            grid-row: 1/2;
+        }
+
+        nav>ul {
+            height: 100%;
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap
+        }
+
+        nav>ul li {
+            flex-basis: 10%;
+            border-right: 2px solid darkgreen;
+            text-align: center;
+            align-content: center;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            grid-column: 1/3;
+            grid-row: 2/3;
+            text-transform: uppercase;
+            align-content: center;
+        }
+
+        h1 span {
+            display: block;
+            font-size: xx-small;
+        }
+
+        aside {
+            grid-column: 2/3;
+            grid-row: 3/6;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: space-between;
+        }
+
+        aside>ul {
+            list-style: none;
+        }
+
+        aside>ul li {
+            width: 100%;
+            padding: 5px;
+            font-size: small;
+            border-bottom: 1px solid limegreen;
+        }
+
+        aside h3 {
+            padding: 5px;
+            flex-basis: 100%;
+            border-top: 2px solid limegreen;
+        }
+
+        .letraPequeña {
+            font-size: 10px;
+        }
+
+        section {
+            grid-column: 1/2;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: space-evenly;
+        }
+
+        section>p {
+            flex-basis: 100%;
+            font-size: small;
+            padding-block: 5px;
+        }
+
+        #contenedor section h3 {
+            flex-basis: 100%;
+            border-bottom: 2px solid limegreen;
+            background-image: url("images/hoja.gif");
+            background-position: right;
+            background-size: 5% 90%;
+            background-repeat: no-repeat;
+        }
+
+        #section1 {
+            grid-row: 3/4;
+        }
+
+        #section2 {
+            grid-row: 4/5;
+        }
+
+        #section3 {
+            grid-row: 5/6;
+        }
+
+        footer {
+            width: 100%;
+            height: 40vh;
+            background-color: black;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: center;
+            gap: 20px;
+        }
+
+        footer>section {
+            flex-basis: 20%;
+            height: 80%;
+        }
+
+        footer ul {
+            height: 70%;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: space-between;
+        }
+
+        footer section ul li::marker {
+            color: limegreen;
+        }
+
+        footer section ul li {
+            font-size: small;
+            border-bottom: 1px solid limegreen;
+        }
+
+        footer>p {
+            flex-basis: 100%;
+            height: 10%;
+            font-size: x-small;
+            text-align: center;
+            align-content: center;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="contenedor">
+        <nav>
+            <ul>
+                <li>home</li>
+                <li>blog</li>
+                <li>fotos</li>
+                <li>nosotros</li>
+                <li>enlaces</li>
+                <li>contacto</li>
+            </ul>
+        </nav>
+
+        <h1>lluvia en las hojas...<span>naturaleza y diseño</span></h1>
+
+        <section id="section1">
+            <h3>Bienvenido</h3>
+            <p class="letraPequeña">Posted by <a href="#">Someone</a> on March 10, 2008 <a href="#">Comments (64)
+                    Full article</a></p>
+            <p>This is Rain on Leaves, a free, fully standards-compliant CSS template designed by
+                FreeCssTemplates for <a href="#">Free CSS Templates.</a> The picture in this template is from
+                <a href="#">PDPhoto.org.</a>
+                This free template is released undera <a href="#">Creative Commons Attributions 2.5</a> license, so
+                you're
+                pretty much free to do whatever you want with it (even use it commercially) provided you keep
+                the links in the footer intact. Aside from that, have fun with it :)
+            </p>
+        </section>
+
+        <section id="section2">
+            <h3>Lorem ipsum sed aliquam</h3>
+            <p class="letraPequeña">Posted by <a href="#">Someone</a> on March 10, 2008 <a href="#">Comments (64)
+                    Full article</a></p>
+            <p>Sed lacus. Donec lectus. Nullam pretium nibh ut turpis. Nam bibendum. In nulla tortor,
+                elementum vel, tempor at, varius non, purus. Mauris vitae nisl nec metus placerat consectetuer.
+                Donec ipsum. Proin imperdiet est. Phasellus <a href="#">dapibus semper uma.</a> Pellentesque ormare,
+                consectetuer nisl felis ac diam. Mauris aliquet. Aliquam sem leo, vulputate sed, convallis at,
+                ultricies quis, justo. Donec nonummy magna quis risus. Quisque eleifend. Phasellus tempor
+                vehicula justo. Aliquam lacia metus ut elit. Suspendisse iaculis mauris nec lorem.</p>
+        </section>
+
+        <section id="section3">
+            <h3>Lorem ipsum sed aliquam</h3>
+            <p class="letraPequeña">Posted by <a href="#">Someone</a> on March 10, 2008 <a href="#">Comments (64)
+                    Full article</a></p>
+            <p>ed lacus. Donec lectus. Nullam pretium nibh ut turpis. Nam bibendum. In nulla tortor,
+                elementum vel, tempor at, varius non, purus. Mauris vitae nisl nec metus placerat consectetuer.
+                Donec ipsum. Proin imperdiet est. Phasellus <a href="#">dapibus semper urna."></a> Pellentesque
+                ormare,
+                consectetuer nisl felis ac diam. Maecenas pede nisl, elementum eu, omare ac, malesuada at,
+                erat. Proin gravida orci porttitor enim accumsan lacinia. Donec condimentum, urna non molestie
+                semper, ligula enim ornare nibh, quis laoreet eros quam eget ante. Aliquam libero. Vivamus nisl
+                nibh, iaculis vitae, viverra sit amet, ullamcorper vitae, turpis. Aliquam erat volutpat.</p>
+        </section>
+
+        <aside>
+            <h3>Aliquam tempus</h3>
+            <p>Mauris vitae nisl nec metus placerat
+                perdiet est. Phasellus dapibus semper
+                consectetuer hendrerit
+            </p>
+
+            <h3>Categorías</h3>
+            <ul>
+                <li><a href="#">Aliquam libero</a></li>
+                <li><a href="#">Consectetuer adipiscing elit</a></li>
+                <li><a href="#">Metus aliquam pellentesque</a></li>
+                <li><a href="#">Suspendisse iaculis mauris</a></li>
+                <li><a href="#">Urnanet non molestie semper</a></li>
+                <li><a href="#">Proin gravida orci porttitor</a></li>
+            </ul>
+
+            <h3>Noticias</h3>
+            <ul>
+                <li><a href="#">Aliquam libero</a></li>
+                <li><a href="#">Consectetuer adipiscing elit</a></li>
+                <li><a href="#">Metus aliquam pellentesque</a></li>
+                <li><a href="#">Suspendisse iaculis mauris</a></li>
+                <li><a href="#">Urnanet non molestie semper</a></li>
+                <li><a href="#">Proin gravida orci porttitor</a></li>
+            </ul>
+
+            <h3>Archivos</h3>
+            <ul>
+                <li><a href="#">Aliquam libero</a></li>
+                <li><a href="#">Consectetuer adipiscing elit</a></li>
+                <li><a href="#">Metus aliquam pellentesque</a></li>
+                <li><a href="#">Suspendisse iaculis mauris</a></li>
+                <li><a href="#">Urnanet non molestie semper</a></li>
+                <li><a href="#">Proin gravida orci porttitor</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+
+        <section id="listaPie1">
+            <h3>Consectetuer</h3>
+            <ul>
+                <li><a href="#">Aliquam libero</a></li>
+                <li><a href="#">Consectetuer adipiscing elit</a></li>
+                <li><a href="#">Metus aliquam pellentesque</a></li>
+                <li><a href="#">Suspendisse iaculis mauris</a></li>
+                <li><a href="#">Urnanet non molestie semper</a></li>
+                <li><a href="#">Proin gravida orci porttitor</a></li>
+            </ul>
+        </section>
+
+        <section id="listaPie2">
+            <h3>Suspendisse</h3>
+            <ul>
+                <li><a href="#">Aliquam libero</a></li>
+                <li><a href="#">Consectetuer adipiscing elit</a></li>
+                <li><a href="#">Metus aliquam pellentesque</a></li>
+                <li><a href="#">Suspendisse iaculis mauris</a></li>
+                <li><a href="#">Urnanet non molestie semper</a></li>
+                <li><a href="#">Proin gravida orci porttitor</a></li>
+            </ul>
+        </section>
+
+        <section id="listaPie3">
+            <h3>Pallentesque</h3>
+            <ul>
+                <li><a href="#">Aliquam libero</a></li>
+                <li><a href="#">Consectetuer adipiscing elit</a></li>
+                <li><a href="#">Metus aliquam pellentesque</a></li>
+                <li><a href="#">Suspendisse iaculis mauris</a></li>
+                <li><a href="#">Urnanet non molestie semper</a></li>
+                <li><a href="#">Proin gravida orci porttitor</a></li>
+            </ul>
+        </section>
+
+        <p>COPYRIGHT (C) 2017 ALPE DESIGN</p>
+    </footer>
+</body>
+
+</html>

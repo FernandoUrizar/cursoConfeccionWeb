@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrega Final Tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-sky-900">
+
+    <div id="contenedor"
+        class="w-[90%] min-h-screen mx-auto grid grid-rows-[auto_auto_1fr_auto_auto_auto] gap-4 bg-sky-500 p-4">
+        <header class="grid grid-cols-2 bg-blue-900 text-white">
+
+            <h1 class="px-4 py-2 text-2xl hover:tracking-[1em] transition-all">Academia</h1>
+
+            <div class="flex items-center text-center">
+
+                <a href="#" class="flex-1  border-l-1 border-white hover:text-xl">Enlace 1</a>
+                <a href="#" class="flex-1 border-l-1 border-white hover:text-xl">Enlace 2</a>
+                <a href="#" class="flex-1 border-l-1 border-white hover:text-xl">Enlace 3</a>
+
+            </div>
+        </header>
+
+        <div
+            class="bg-blue-800 text-2xl text-white text-right rounded-lg hover:text-left hover:text-black hover:bg-blue-300 px-6 transition-all">
+            Bienvenido
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+            <div
+                class="bg-orange-500 text-white rounded-lg flex flex-col justify-between text-center p-6 hover:bg-orange-700 transition-colors">
+                <h2 class="text-2xl font-bold">HTML</h2>
+                <p class="text-lg my-4">Aprende HTML</p>
+                <a href="#"
+                    class="inline-block bg-white/20 px-4 py-2 rounded-lg text-center hover:text-orange-700 hover:font-bold hover:bg-white">Ver
+                    curso</a>
+            </div>
+
+            <div
+                class="bg-purple-500 text-white rounded-lg flex flex-col justify-between text-center p-6 hover:bg-purple-700 transition-colors">
+                <h2 class="text-2xl font-bold">CSS</h2>
+                <p class="text-lg my-4">Aprende CSS y diseño web</p>
+                <a href="#"
+                    class="inline-block bg-white/20 py-2 px-4 rounded hover:bg-white hover:text-purple-700 font-bold transition-colors">Ver
+                    curso</a>
+            </div>
+
+            <div
+                class="bg-yellow-500 text-white rounded-lg flex flex-col justify-between text-center p-6 hover:bg-yellow-700 transition-colors">
+                <h2 class="text-2xl font-bold">JavaScript</h2>
+                <p class="text-lg my-4">Aprende programación con JS</p>
+                <a href="#"
+                    class="inline-block bg-white/20 py-2 px-4 rounded hover:bg-white hover:text-yellow-700 font-bold transition-colors">Ver
+                    curso</a>
+        </section>
+
+        <form class="grid grid-cols-1 md:grid-cols-2ddd gap-4 bg-white p-6 rounded-lg shadow">
+
+            <h2 class="md:col-span-2 text-xl font-bold text-gray-800">Contacto</h2>
+
+            <div class="flex flex-col gap-1">
+                <label for="nombre" class="font-semibold text-gray-700">Nombre:</label>
+                <input type="text" id="nombre" required
+                    class="w-full border border-gray-300 rounded-lg focus:outline-2 focus:outline-blue-500 p-2">
+            </div>
+
+            <div class="flex flex-col gap-1">
+                <label for="telefono" class="font-semibold text-gray-700">Teléfono:</label>
+                <input type="text" id="telefono" required
+                    class="w-full border border-gray-300 rounded-lg focus:outline-2 focus:outline-blue-500 p-2">
+            </div>
+
+            <div class="flex flex-col gap-1">
+                <label for="correo" class="font-semibold text-gray-700">e-mail:</label>
+                <input type="email" id="correo" required
+                    class="w-full border border-gray-300 rounded-lg focus:outline-2 focus:outline-blue-500 p-2">
+            </div>
+
+            <div class="flex flex-col gap-1">
+                <label for="motivo" class="font-semibold text-gray-700">Motivo:</label>
+                <input type="text" id="motivo" required
+                    class="w-full border border-gray-300 rounded-lg focus:outline-2 focus:outline-blue-500 p-2">
+            </div>
+
+            <button type="button"
+                class="w-[20%] px-4 py-2 mx-auto bg-green-700 text-white border-1 rounded-lg hover:text-black">Enviar</button>
+        </form>
+
+
+
+        <footer class="bg-blue-900 text-white text-xl py-4 rounded-lg text-center hover:tracking-[1em] transition-all">
+            Footer
+        </footer>
+    </div>
+</body>
+
+</html>

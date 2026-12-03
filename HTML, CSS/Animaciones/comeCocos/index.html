@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacman</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 1000px;
+            margin: 0 auto;
+            background-color: grey;
+            position: relative;
+        }
+
+        .bola {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: black;
+            position: absolute;
+        }
+
+        #bola1,
+        #bola2,
+        #bola3,
+        #bola4 {
+            top: 200px;
+        }
+
+        #bola1 {
+            left: 20%;
+            animation: eliminar1 4s infinite step-end;
+        }
+
+        #bola2 {
+            left: 40%;
+            animation: eliminar2 4s infinite step-end;
+        }
+
+        #bola3 {
+            left: 60%;
+            animation: eliminar3 4s infinite step-end;
+        }
+
+        #bola4 {
+            left: 80%;
+            animation: eliminar4 4s infinite step-end;
+        }
+
+        @keyframes eliminar1 {
+            0% {
+                opacity: 1;
+            }
+
+            20% {
+                opacity: 0
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        @keyframes eliminar2 {
+            0% {
+                opacity: 1;
+            }
+
+            40% {
+                opacity: 0
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        @keyframes eliminar3 {
+            0% {
+                opacity: 1;
+            }
+
+            60% {
+                opacity: 0
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        @keyframes eliminar4 {
+            0% {
+                opacity: 1;
+            }
+
+            80% {
+                opacity: 0
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+
+        .cabeza {
+            width: 100px;
+            height: 50px;
+            background-color: yellow;
+            position: absolute;
+        }
+
+        #pacman {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 160px;
+            left: 0;
+            animation: mover 4s infinite linear;
+        }
+
+        #cabezaArriba {
+            border-top-left-radius: 100px;
+            border-top-right-radius: 100px;
+            top: 0;
+            transform-origin: bottom center;
+            animation: comerArriba 1s infinite ease-in-out alternate;
+        }
+
+        #cabezaAbajo {
+            border-bottom-left-radius: 100px;
+            border-bottom-right-radius: 100px;
+            top: 50px;
+            transform-origin: top center;
+            animation: comerAbajo 1s infinite ease-in-out alternate;
+        }
+
+        @keyframes comerAbajo {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(30deg);
+            }
+        }
+
+        @keyframes comerArriba {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(-30deg);
+            }
+        }
+
+        @keyframes mover {
+            0% {
+                transform: translateX(0);
+            }
+
+            20% {
+                transform: translateX(200px);
+            }
+
+            40% {
+                transform: translateX(400px);
+            }
+
+            60% {
+                transform: translateX(600px);
+            }
+
+            80% {
+                transform: translateX(800px);
+            }
+
+            100% {
+                transform: translateX(1000px);
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bola" id="bola1"></div>
+    <div class="bola" id="bola2"></div>
+    <div class="bola" id="bola3"></div>
+    <div class="bola" id="bola4"></div>
+
+    <div id="pacman">
+        <div class="cabeza" id="cabezaArriba"></div>
+        <div class="cabeza" id="cabezaAbajo"></div>
+    </div>
+</body>
+
+</html>

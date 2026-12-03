@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agencia de Viajes</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: rgb(154, 57, 22);
+        }
+
+        #contenedor {
+            width: 80%;
+            height: 100vh;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2.5fr 1fr;
+            grid-template-rows: 1fr 0.5fr 3fr 4fr 2fr 4fr 1fr;
+            gap: 1px;
+        }
+
+        h1 {
+            grid-column: 1/3;
+            grid-row: 1/2;
+            color: rgb(205, 167, 72);
+            align-content: center;
+            padding-left: 5px;
+        }
+
+        #eslogan {
+            color: white;
+            font-size: small;
+            display: block;
+        }
+
+        nav {
+            grid-column: 1/3;
+            grid-row: 2/3;
+            background-color: bisque;
+            align-content: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            flex-basis: 16%;
+            font-size: small;
+            text-transform: uppercase;
+            text-align: center;
+            color: darkred;
+            align-content: center;
+        }
+
+        #imagen {
+            grid-column: 1/3;
+            grid-row: 3/4;
+            background-image: url("images/1.jpg");
+            background-size: 100% 100%;
+        }
+
+        main {
+            grid-column: 1/2;
+            grid-row: 4/6;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: space-between;
+        }
+
+        main h3 {
+            flex-basis: 100%;
+            color: rgb(205, 167, 72);
+            padding: 5px;
+        }
+
+        main p,
+        #asideAbajo p {
+            flex-basis: 100%;
+            color: white;
+            font-size: 12px;
+            padding: 5px;
+        }
+
+        main p a,
+        #asideArriba ul a,
+        #asideAbajo p a {
+            color: rgb(205, 167, 72);
+        }
+
+        #asideArriba {
+            grid-column: 2/3;
+            grid-row: 4/5;
+        }
+
+        #asideArriba h4,
+        #asideAbajo h4 {
+            flex-basis: 100%;
+            color: rgb(205, 167, 72);
+            border-block: 2px solid rgb(205, 167, 72);
+            align-content: center;
+        }
+
+        #asideArriba li {
+            color: rgb(205, 167, 72);
+            font-size: 12px;
+        }
+
+        #asideAbajo,
+        #asideArriba,
+        article {
+            padding: 5px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #asideAbajo {
+            grid-column: 2/3;
+            grid-row: 5/7;
+        }
+
+        #asideAbajo .fecha {
+            color: black;
+            font-weight: bold;
+        }
+
+        article {
+            grid-column: 1/2;
+            grid-row: 6/7;
+        }
+
+        article h4 {
+            flex-basis: 100%;
+            height: 20%;
+            color: rgb(205, 167, 72);
+            align-content: center;
+        }
+
+        article ul {
+            flex-basis: 90%;
+            height: 80%;
+            color: white;
+            font-size: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: space-between;
+        }
+
+        article ul li {
+            flex-basis: 100%;
+        }
+
+        footer {
+            grid-column: 1/3;
+            grid-row: 7/8;
+            background-color: rgb(138, 24, 24);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        footer p {
+            flex-basis: 100%;
+            font-size: xx-small;
+            color: white;
+            text-align: center;
+            align-content: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="contenedor">
+
+        <h1>Conoce EEUU
+            <span id="eslogan">Fernando TriCampeon</span>
+        </h1>
+
+        <nav>
+            <ul>
+                <li>inicio</li>
+                <li>sobre nosotros</li>
+                <li>destinos</li>
+                <li>ruta 66</li>
+                <li>multimedia</li>
+                <li>contacta</li>
+            </ul>
+        </nav>
+
+        <div id="imagen"></div>
+
+        <main>
+            <h3>Welcome to our website</h3>
+            <p>This is desert, a free css template with jquery slider. It is suitable for all types of websites
+                including
+                businesses, organisations and personal sites</p>
+            <p>It is released under the Creative Commons licence, which means you are free to use it, edit it or
+                redistribute it as long as you keep the link at the bottom to <a href="#">Electric Towel Rails</a></p>
+            <p>Photos are taken from <a href="#">stock.xchng</a></p>
+            <p>Morbi nisl nibh, mollis id vulputate nec; tempus vel nibh. Suspendisse adipiscing volutpat purus et
+                tempor.
+                Mauris faucibus lacus quis nisl scelerisque bibendum! Sed interdum mattis auque quis elementum.
+                Nullam
+                suscipit nibh quis mi cursus ullamcorper! Cum sociis natoque penatibus et magnis dis parturient
+                montes,
+                nascetur ridiculus mus.</p>
+            <p>Proin viverra volutpat sem; a mollis tellus condimentum vitae. Aenean dictum posuere arcu, a
+                facilisis
+                nulla
+                gravida non. Maecenas imperdiet neque id leo congue vitae tincidunt tellus porttitor. Donec lectus
+                nibh,
+                consectetur auctor luctus non, eleifend a nisi.
+            </p>
+        </main>
+
+        <aside id="asideArriba">
+            <h4>OUR SERVICES</h4>
+            <ul>
+                <li><a href="">Curabitur convallis urna quis</a></li>
+                <li><a href="">Dui blandit et blandit justo</a></li>
+                <li><a href="">Rhoncus. Sed dui justo,</a></li>
+                <li><a href="">Ornare sit amet pharetra eu,</a>
+                </li>
+                <li><a href="">Volutpat vel eros. Vestibulum</a>
+                </li>
+                <li><a href="">Ante ipsum primis in faucibus</a>
+                </li>
+            </ul>
+        </aside>
+
+        <aside id="asideAbajo">
+            <h4>LATEST NEWS</h4>
+            <p><span class="fecha">20.10.2010</span><a href="#"> Lorem ipsum dolor si</a> Proin vitae
+                lorem vel tortor vestibulum fringilla vel ut turpis.</p>
+            <p><span class="fecha">19.10.2010 </span><a href="#"> Consectetuer adipiscing elit</a> Proin
+                vitae lorem vel tortor vestibulum fringilla vel ut
+                turpis. Phasellus pulvinar hendrerit ligula</p>
+            <p><span class="fecha">18.08.2010 </span><a href="#"> Praesent vestibulum e</a> Sed sagittis
+                mauris sed mi scelerisque pellentesque.
+                Praesent quis arcu mauris!</p>
+        </aside>
+
+        <article>
+            <h4>What We Can Do For You:</h4>
+            <ul>
+                <li>Phasellus commodo dictum pellentesque</li>
+                <li>Integer eget turpis arcu</li>
+                <li>Nam pharetra felis a libero</li>
+                <li>Phasellus semper viverra</li>
+            </ul>
+        </article>
+
+        <footer>
+            <p>© TuSitio 2017 - ХНTML| CSS</p>
+            <p>Design by ALPE Design</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>
