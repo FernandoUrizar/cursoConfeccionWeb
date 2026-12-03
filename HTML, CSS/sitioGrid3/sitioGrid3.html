@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio Grid 3</title>
+
+    <style>
+        #contenedor {
+            width: 90%;
+            height: 90vh;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            grid-template-rows: 1fr 9fr 0.5fr;
+            gap: 10px;
+        }
+
+        #contenedor>* {
+            border: 1px solid black;
+        }
+
+        header {
+            background-color: lime;
+            grid-column: 1/3;
+            grid-row: 1/2;
+        }
+
+        nav {
+            background-color: red;
+            grid-column: 1/2;
+            grid-row: 2/3;
+        }
+
+        section {
+            grid-column: 2/3;
+            grid-row: 2/3;
+            padding: 5px;
+            display: grid;
+            grid-template-columns: repeat(2, 2fr) repeat(2, 1fr) repeat(2, 2fr);
+            grid-template-rows: 1fr 3fr repeat(2, 2fr);
+            gap: 5px;
+        }
+
+        section>* {
+            border: 1px solid black;
+        }
+
+        .rosa {
+            background-color: pink;
+            grid-column: 1/7;
+            grid-row: 1/2;
+        }
+
+        .naranja {
+            background-color: orange;
+        }
+
+        #naranja1 {
+            grid-column: 1/4;
+            grid-row: 2/3;
+        }
+
+        #naranja2 {
+            grid-column: 4/7;
+            grid-row: 2/3;
+        }
+
+        .azul {
+            background-color: blue;
+        }
+
+        #azul1,
+        #azul2,
+        #azul3,
+        #azul4,
+        #azul5 {
+            grid-row: 3/4;
+        }
+
+        #azul6,
+        #azul7,
+        #azul8,
+        #azul9,
+        #azul10 {
+            grid-row: 4/5;
+        }
+
+        #azul1,
+        #azul6 {
+            grid-column: 1/2;
+        }
+
+        #azul2,
+        #azul7 {
+            grid-column: 2/3;
+        }
+
+        #azul3,
+        #azul8 {
+            grid-column: 3/5;
+        }
+
+        #azul4,
+        #azul9 {
+            grid-column: 5/6;
+        }
+
+        #azul5,
+        #azul10 {
+            grid-column: 6/7;
+        }
+
+        footer {
+            background-color: lime;
+            grid-column: 1/3;
+            grid-row: 3/4;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="contenedor">
+        <header></header>
+        <nav></nav>
+        <section>
+            <div class="rosa"></div>
+            <div class="naranja" id="naranja1"></div>
+            <div class="naranja" id="naranja2"></div>
+            <div class="azul" id="azul1"></div>
+            <div class="azul" id="azul2"></div>
+            <div class="azul" id="azul3"></div>
+            <div class="azul" id="azul4"></div>
+            <div class="azul" id="azul5"></div>
+            <div class="azul" id="azul6"></div>
+            <div class="azul" id="azul7"></div>
+            <div class="azul" id="azul8"></div>
+            <div class="azul" id="azul9"></div>
+            <div class="azul" id="azul10"></div>
+        </section>
+        <footer></footer>
+    </div>
+
+</body>
+
+</html>
